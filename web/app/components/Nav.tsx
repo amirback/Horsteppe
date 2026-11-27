@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { content } from "../lib/content";
-import { portfolio } from "../lib/portfolio-content";
 import { studio } from "../lib/studio-content";
 import { LOCALES, LOCALE_META, type Lang } from "../lib/i18n";
 import { Logo } from "./ui";
@@ -83,7 +82,6 @@ export function Nav({
   const links = [
     { href: `/${lang}#how`, label: t.nav.product },
     { href: `/${lang}/pricing`, label: t.nav.pricing },
-    { href: `/${lang}/portfolio`, label: portfolio[lang].nav },
   ];
 
   return (

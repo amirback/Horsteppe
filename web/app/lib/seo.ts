@@ -21,7 +21,7 @@ export const SEO: Record<Lang, { title: string; description: string }> = {
 };
 
 /** Публичные страницы, которые стоит показывать поиску. Путь — после языка. */
-export const PUBLIC_PATHS = ["", "/pricing", "/portfolio", "/help", "/privacy", "/terms", "/cookies"] as const;
+export const PUBLIC_PATHS = ["", "/pricing", "/help", "/privacy", "/terms", "/cookies"] as const;
 
 /**
  * Метаданные конкретной страницы.
